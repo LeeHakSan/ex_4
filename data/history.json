@@ -951,5 +951,14 @@
     "sourceDate": "2026-12-07",
     "fetchedAtUtc": "2026-12-08T10:47:50.419Z",
     "timezone": "Asia/Seoul"
+  },
+  {
+    "date": "2026-12-09",
+    "rate": 1318.96,
+    "unit": "KRW / 1 USD",
+    "source": "https://api.frankfurter.dev/v1/latest?base=USD&symbols=KRW",
+    "sourceDate": "2026-12-08",
+    "fetchedAtUtc": "2026-12-09T11:03:38.325Z",
+    "timezone": "Asia/Seoul"
   }
 ]
